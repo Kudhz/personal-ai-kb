@@ -1,0 +1,21 @@
+# Secrets & credentials — NEVER commit to Knowledge Base
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.kdbx
+*secret*
+*credential*
+*token*
+id_rsa*
+id_ed25519*
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
