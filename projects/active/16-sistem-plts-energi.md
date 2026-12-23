@@ -1,6 +1,6 @@
 # Sistem PLTS dan Energi
 
-- **Status:** Backlog *(sementara — perlu konfirmasi status masing-masing sub-proyek)*
+- **Status:** Aktif (dipindah dari Backlog, 21 Desember 2026)
 - **Domain:** Campuran (Miangas: Operasional/Kantor; Rumah: Pribadi) *(asumsi)*
 - **Terakhir diverifikasi:** Belum diverifikasi langsung (sumber: wawancara 28 November 2026)
 
